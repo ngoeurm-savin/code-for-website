@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - THE PREMUIM WATCH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"> 
+                <i>
+                    <img width="60px" style="border-radius: 50%;" src="https://img.freepik.com/premium-vector/man-watch-symbol-icon-logo-design_106330-553.jpg" alt="">                       
+                </i> THE PREMUIM WATCH
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="bi bi-cart3"></i> Cart
+                            <span class="badge bg-primary rounded-pill" id="cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="login.html">Log in</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html">Profile</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section  class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div style="background-color: rgb(217, 218, 218);"  class="form-container">
+                    <div class="text-center">
+                    <img  width="60px" style="border-radius: 50%;  " src="https://img.freepik.com/premium-vector/man-watch-symbol-icon-logo-design_106330-553.jpg" alt=""></div>
+                    <h2 class="text-center mb-4">Log in</h2>
+                    <p class="text-center text-muted mb-4">Sign in to your account to continue shopping</p>
+
+                    <form id="login-form" onsubmit="validateLoginForm(event)">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address
+                            </label>
+                            <input type="email" 
+                                   class="form-control" 
+                                   id="email" 
+                                   placeholder="Enter your email"
+                                   required>
+                            <div class="invalid-feedback" id="email-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password" class="form-label">Password </label>
+                            <input type="password" 
+                                   class="form-control" 
+                                   id="password" 
+                                   placeholder="Enter your password"
+                                   required>
+                            <div class="invalid-feedback" id="password-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="remember-me">
+                                <label class="form-check-label" for="remember-me">
+                                    Remember me
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="d-grid mb-3">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="bi bi-box-arrow-in-right"></i> Log in
+                            </button>
+                        </div>
+
+                        <div class="text-center">
+                            <a href="#" class="text-decoration-none">Forgot your password?</a>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <div class="text-center">
+                            <p class="mb-0">Don't have an account? <a href="register.html" class="text-primary">Register here</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Us</h5>
+                    <p>We are a watches expert by offering the best products at competitive prices. Your satisfaction is our priority.</p>
+                    <a href="about.html" class="btn btn-outline-light btn-sm">Learn More</a>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">   
+                        <li><i class="bi bi-envelope"></i> thepremuimwatch4210@gmail.com</li>
+                        <li><i class="bi bi-phone"></i> +855 788 708 38</li>
+                        <li><i class="bi bi-geo-alt"></i> Sangkae, Battambang, Cambodia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                 <p>&copy; 2025 THE PREMUIM WATCH Store. All rights reserved.@Ngoeurm Savin</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+

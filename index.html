@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - THE PREMUIM WATCH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i >
+                    <img width="60px" style="border-radius: 50%;" src="https://img.freepik.com/premium-vector/man-watch-symbol-icon-logo-design_106330-553.jpg" alt="">
+                </i> THE PREMUIM WATCH
+                <br>
+                
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="bi bi-cart3"></i> Cart
+                            <span class="badge bg-primary rounded-pill" id="cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html">Profile</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container"> 
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2>Welcome to our store</h2>
+                    <p>Discover amazing watches at affortable prices. Shop the latest trends and enjoy fast, secure
+                        delivery.</p>
+                    <a href="products.html" class="btn btn-light btn-lg">Shop Now</a>
+                </div>
+                <div class="col-lg-6">
+                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img style="border-radius: 20px;" src="https://cdn.dribbble.com/userupload/8224735/file/original-48cdcea137da40965b4ad52b3cf6a012.png" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img style="border-radius: 20px;" src="https://cdnb.artstation.com/p/assets/images/images/043/916/283/large/neeraj-kumar-watch-banner.jpg?1638602434" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img style="border-radius: 20px;"  src="https://i0.wp.com/storage.googleapis.com/stateless-watchilove-com/2020/07/f2954166-85303_banner_1200x600-1-1024x512.jpg?resize=1024%2C512&ssl=1" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img style="border-radius: 20px;"  src="https://cdn.shopify.com/s/files/1/0420/9360/9109/files/Silver_Elegant_Happy_New_Year_2023_Banner_1_1024x1024.png?v=1706524149" class="d-block w-100" alt="...">
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="container py-5">
+        <h2 class="section-heading">Featured Products</h2>
+        <div class="row">
+            <!-- Product 1 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card product-card">
+                    <img src="https://images.watchfinder.co.uk/images/watchfinderimages/media/articles/0/2024/09/04/Rolex-Daytona-M-O-P-ed.jpg" class="card-img-top"
+                        alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Rolex-Daytona</h5>
+                        <div class="rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                            <span class="ms-2">4.5</span>
+                        </div>
+                        <p class="price">$799.99</p>
+                        <a href="product-details.html?id=1" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card product-card">
+                    <img src="https://images.watchfinder.co.uk/images/watchfinderimages/media/articles/0/2023/08/22/Rolex-Daytona-116508-John-Mayer.jpg" class="card-img-top"
+                        alt="Product 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Rolex-John Mayer Daytona</h5>
+                        <div class="rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <span class="ms-2">5.0</span>
+                        </div>
+                        <p class="price">$1999.99</p>
+                        <a href="product-details.html?id=2" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card product-card">
+                    <img src="https://images.watchfinder.co.uk/images/watchfinderimages/media/articles/0/2023/08/22/GMT-Master-SARU-edit.jpg" class="card-img-top"
+                        alt="Product 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Rolex-SARU GMT-Master II</h5>
+                        <div class="rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                            <span class="ms-2">4.0</span>
+                        </div>
+                        <p class="price">$2299.99</p>
+                        <a href="product-details.html?id=3" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <a href="products.html" class="btn btn-outline-primary btn-lg">View All Products</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container py-5">
+            <h2 class="section-heading">Shop by Category</h2>
+            <div class="row">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="category-card">
+                        <i class="bi bi-phone"></i>
+                        <h4>Electronics</h4>
+                        <p>Latest gadgets and devices</p>
+                        <a href="products.html?category=electronics" class="btn btn-outline-primary">Browse</a>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="category-card">
+                        <i class="bi bi-bag"></i>
+                        <h4>Fashion</h4>
+                        <p>Trendy clothing/accessories</p>
+                        <a href="products.html?category=fashion" class="btn btn-outline-primary">Browse</a>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="category-card">
+                        <i class="bi bi-house"></i>
+                        <h4>Home & Living</h4>
+                        <p>Furniture and decor</p>
+                        <a href="products.html?category=home" class="btn btn-outline-primary">Browse</a>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="category-card">
+                        <i class="bi bi-book"></i>
+                        <h4>Books</h4>
+                        <p>Best sellers and more</p>
+                        <a href="products.html?category=books" class="btn btn-outline-primary">Browse</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Us</h5>
+                    <p>We are a watches expert offering the best products at competitive prices. Your
+                        satisfaction is our priority.</p>
+                    <a href="about.html" class="btn btn-outline-light btn-sm">Learn More</a>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-envelope"></i> thepremuimwatch4210@gmail.com</li>
+                        <li><i class="bi bi-phone"></i> +855 788 708 38</li>
+                        <li><i class="bi bi-geo-alt"></i> Sangkae, Battambang, Cambodia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 THE PREMUIM WATCH Store. All rights reserved.@Ngoeurm Savin</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

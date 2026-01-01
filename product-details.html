@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - THE PREMUIM WACTH</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-shop"></i> THE PREMUIM WATCH
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="bi bi-cart3"></i> Cart
+                            <span class="badge bg-primary rounded-pill" id="cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html">Profile</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Details Section -->
+    <section class="container py-5">
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item"><a href="products.html">Products</a></li>
+                <li class="breadcrumb-item active">Product Details</li>
+            </ol>
+        </nav>
+
+        <div class="row">
+            <!-- Product Gallery -->
+            <div class="col-lg-6 mb-4">
+                <div class="product-gallery">
+                    <!-- Main Image -->
+                    <img style="cursor: pointer;" src="https://images.watchfinder.co.uk/images/watchfinderimages/media/articles/0/2024/09/04/Rolex-Daytona-M-O-P-ed.jpg" 
+                         alt="Product Image" 
+                         class="img-fluid mb-5" 
+                         id="main-product-image">
+
+                    
+                    <!-- Thumbnail Images -->
+                    <div class="row g-2">
+                        <div class="col-3">
+                            <img style="cursor: pointer;"  src="https://media.rolex.com/image/upload/q_auto:eco/f_auto/t_v7-grid/c_limit,w_1920/v1/catalogue/2025/upright-bba-with-shadow/m126610lv-0002.jpg" 
+                                 alt="Thumbnail 1" 
+                                 class="img-fluid cursor-pointer border rounded"
+                                 onclick="changeMainImage(this.src)">
+                        </div>
+                        <div class="col-3">
+                            <img style="cursor: pointer;"  src="https://www.relojeriaalemana.com/ra2020/assets/img/watches/landscape/upright/m126515ln-0006.webp" 
+                                 alt="Thumbnail 2" 
+                                 class="img-fluid cursor-pointer border rounded"
+                                 onclick="changeMainImage(this.src)">
+                        </div>
+                        <div class="col-3">
+                            <img style="cursor: pointer;"  src="https://www.persinandrobbin.com/upload/rolex_v7/product/landscape/upright_m126509-0001.webp" 
+                                 alt="Thumbnail 3" 
+                                 class="img-fluid cursor-pointer border rounded"
+                                 onclick="changeMainImage(this.src)">
+                        </div>
+                        <div class="col-3">
+                            <img style="cursor: pointer;"  src="https://www.namsawang.com/images/rolex-v7/models/watches/upright/landscape/m126711chnr-0002.webp" 
+                                 alt="Thumbnail 4" 
+                                 class="img-fluid cursor-pointer border rounded"
+                                 onclick="changeMainImage(this.src)">
+                        </div>
+                         <!-- Electronic watch -->
+                        <h1 style="font-size: 25px;">Rolex Smart Watch Detail</h1>
+                        <div class="col-3">
+                            <img style="cursor: pointer;"  src="https://www.fireboltt.com/cdn/shop/files/talk-gold-black-ss_1_1080x.png?v=1753951956" 
+                                 alt="Thumbnail 4" 
+                                 class="img-fluid cursor-pointer border rounded"
+                                 onclick="changeMainImage(this.src)">
+                        </div>
+
+                        <div class="col-3">
+                            <img style="cursor: pointer;"  src="https://infiswap.com/wp-content/uploads/2024/07/fi52-1.jpg" 
+                                 alt="Thumbnail 4" 
+                                 class="img-fluid cursor-pointer border rounded"
+                                 onclick="changeMainImage(this.src)">
+                        </div>
+
+                        <div class="col-3">
+                            <img style="cursor: pointer;"  src="https://m.media-amazon.com/images/I/71trRhOqqjL.jpg" 
+                                 alt="Thumbnail 4" 
+                                 class="img-fluid cursor-pointer border rounded"
+                                 onclick="changeMainImage(this.src)">
+                        </div>
+
+                        <div class="col-3">
+                            <img style="cursor: pointer;"  src="https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/309313_0_wzgogp.png" 
+                                 alt="Thumbnail 4" 
+                                 class="img-fluid cursor-pointer border rounded"
+                                 onclick="changeMainImage(this.src)">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Information -->
+            <div class="col-lg-6">
+                <div class="product-info">
+                    <h1>Rolex-Daytona</h1>
+                    
+                    <!-- Rating -->
+                    <div class="rating mb-3">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <span class="ms-2">4.5 (128 reviews)</span>
+                    </div>
+
+                    <!-- Price -->
+                    <div class="price-large" id="product-price">$799.99</div>
+
+                    <!-- Stock Status -->
+                    <div class="stock-status in-stock" id="stock-status">
+                        <i class="bi bi-check-circle"></i> In Stock
+                    </div>
+
+                    <!-- Description -->
+                    <div class="mt-4 mb-4">
+                        <h4>Description</h4>
+                        <p id="product-description">
+                            THE PEWMUIM WATCH is a premium timepiece created for individuals who appreciate quality, precision, and elegant design. Each watch is crafted with attention to detail, combining modern technology with a timeless aesthetic.
+
+The watch features a durable case, a refined dial, and a comfortable strap designed for long-term wear. Its high-precision movement ensures accurate timekeeping, making it suitable for daily use as well as formal occasions.
+
+Designed to complement both classic and contemporary styles, THE PEWMUIM WATCH reflects professionalism, confidence, and luxury. It is not just a watch, but a statement of reliability and refined taste.
+                        </p>
+                    </div>
+
+                    <!-- Features -->
+                    <div class="mb-4">
+                        <h5>Key Features:</h5>
+                        <ul>
+                            <li>⌚ Precision Timekeeping</li>
+                            <li>💎 Premium Design</li>
+                            <li>💧 Water Resistance</li>
+                            <li>🕶️ Scratch-Resistant Glass</li>
+                            <li>🎯 Comfortable Fit</li>
+                            <li>👔 Versatile Style</li>
+                        </ul>
+                    </div>
+
+                    <!-- Quantity Selector -->
+                    <div class="quantity-selector">
+                        <label class="form-label me-3"><strong>Quantity:</strong></label>
+                        <button class="btn btn-outline-secondary" onclick="decreaseQuantity()">-</button>
+                        <input type="number" 
+                               class="form-control text-center" 
+                               id="quantity-input" 
+                               value="1" 
+                               min="1" 
+                               max="10">
+                        <button class="btn btn-outline-secondary" onclick="increaseQuantity()">+</button>
+                    </div>
+
+                    <!-- Add to Cart Button -->
+                    <div class="mt-4">
+                        <button class="btn btn-primary btn-lg me-3" onclick="addProductToCart()">
+                            <i class="bi bi-cart-plus"></i> Add to Cart
+                        </button>
+                        <button class="btn btn-outline-secondary btn-lg">
+                            <i class="bi bi-heart"></i> Add to Wishlist
+                        </button>
+                    </div>
+
+                    <!-- Shipping Info -->
+                    <div class="mt-4 p-3 bg-light rounded">
+                        <h6><i class="bi bi-truck"></i> Shipping Information</h6>
+                        <p class="mb-0">Free shipping on orders over $100. Estimated delivery: 3-5 business days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Reviews Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3>Customer Reviews</h3>
+                <hr>
+
+                <!-- Review 1 -->
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                        <div>
+                            <strong>Jay Coppe</strong>
+                            <div class="rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                        <small class="text-muted">2 days ago</small>
+                    </div>
+                    <p>Excellent watch case! Great quality and very comfortable to use for long periods.</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                        <div>
+                            <strong>Jane Vireak</strong>
+                            <div class="rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                        </div>
+                        <small class="text-muted">1 week ago</small>
+                    </div>
+                    <p>Good value for money. Battery life is impressive, though noise cancellation could be better.</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                        <div>
+                            <strong>Sok Kakada</strong>
+                            <div class="rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                        </div>
+                        <small class="text-muted">2 weeks ago</small>
+                    </div>
+                    <p>Smart watches at this price point. Very satisfied with my purchase!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Us</h5>
+                    <p>We are a watches expert offering the best products at competitive prices. Your satisfaction is our priority.</p>
+                    <a href="about.html" class="btn btn-outline-light btn-sm">Learn More</a>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                         <li><i class="bi bi-envelope"></i>thepremuimwatch4210@gmail.com</li>
+                        <li><i class="bi bi-phone"></i> +855 788 708 38</li>
+                        <li><i class="bi bi-geo-alt"></i> Sangkae, Battambang, Cambodia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 THE PREMUIM WATCH Store. All rights reserved.@Ngoeurm Savin</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+    
+    <!-- Product Details Specific Script -->
+    <script>
+        // Product data (in a real app, this would come from an API)
+        const products = {
+            1: { name: 'Wireless Headphones', price: 79.99, image: 'https://via.placeholder.com/600x600/007bff/ffffff?text=Product+Image' },
+            2: { name: 'Smart Watch', price: 199.99, image: 'https://via.placeholder.com/600x600/28a745/ffffff?text=Product+Image' },
+            3: { name: 'Bluetooth Speaker', price: 49.99, image: 'https://via.placeholder.com/600x600/dc3545/ffffff?text=Product+Image' }
+        };
+
+        // Get product ID from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const productId = parseInt(urlParams.get('id')) || 1;
+        const product = products[productId] || products[1];
+
+        // Update product details
+        document.getElementById('product-name').textContent = product.name;
+        document.getElementById('product-price').textContent = '$' + product.price.toFixed(2);
+        document.getElementById('main-product-image').src = product.image;
+
+        // Change main image when thumbnail is clicked
+        function changeMainImage(imageSrc) {
+            document.getElementById('main-product-image').src = imageSrc;
+        }
+
+        // Quantity controls
+        function increaseQuantity() {
+            const input = document.getElementById('quantity-input');
+            const currentValue = parseInt(input.value);
+            if (currentValue < 10) {
+                input.value = currentValue + 1;
+            }
+        }
+
+        function decreaseQuantity() {
+            const input = document.getElementById('quantity-input');
+            const currentValue = parseInt(input.value);
+            if (currentValue > 1) {
+                input.value = currentValue - 1;
+            }
+        }
+
+        // Add product to cart
+        function addProductToCart() {
+            const quantity = parseInt(document.getElementById('quantity-input').value);
+            const productName = document.getElementById('product-name').textContent;
+            const price = parseFloat(document.getElementById('product-price').textContent.replace('$', ''));
+            const image = document.getElementById('main-product-image').src;
+            
+            addToCart(productId, productName, price, image, quantity);
+        }
+    </script>
+</body>
+</html>
+
